@@ -1,1 +1,1 @@
-Welcome to the 666 wiki!
+Welcome to the ладон666!
