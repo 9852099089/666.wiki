@@ -4,7 +4,10 @@
 АО Деловая среда
 регистр-знак: REQ-211699
 עמנואל‌‎666 +79852099089
-![Screenshot_20230415-165212~2](https://user-images.githubusercontent.com/130136939/232574335-f037d54f-4f7d-4581-8d00-afa912e851c8.png)
+
+https://user-images.githubusercontent.com/130136939/234717054-306c118c-3781-4120-800e-7b41e5b61e41.mp4
+
+
 ![Lumii_20230420_000121762~2](https://user-images.githubusercontent.com/130136939/233214042-7831303a-1830-4693-9424-0973c51d75bc.jpg)
 ![Lumii_20230420_000506983](https://user-images.githubusercontent.com/130136939/233214049-3dfaf296-f46b-4035-8ca4-d4222d2990ae.jpg)
 ![Lumii_20230419_235242777](https://user-images.githubusercontent.com/130136939/233214072-254c315e-62f4-4651-a51e-8590091d0a1c.jpg)
