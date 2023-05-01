@@ -5,8 +5,7 @@
 регистр-знак: REQ-211699
 עמנואל‌‎666 +79852099089
 
-https://user-images.githubusercontent.com/130136939/234717054-306c118c-3781-4120-800e-7b41e5b61e41.mp4
-![0_banknoty-rf~4_watermark_сб_29042023_212953](https://user-images.githubusercontent.com/130136939/235490179-052eda96-4a6f-42b5-82b0-af5f8235bced.jpg)
+images.githubusercontent.com/130136939/235490179-052eda96-4a6f-42b5-82b0-af5f8235bced.jpg)
 ![0_2020-04-0201_watermark_сб_29042023_212854](https://user-images.githubusercontent.com/130136939/235490187-417f8867-30ce-42ee-9416-59315403eb48.jpg)
 ![0_Screenshot_20230501-190014~5_watermark_пн_01052023_192951](https://user-images.githubusercontent.com/130136939/235490191-f6ec75aa-7d8c-4c43-9a2c-829329640e3f.jpg)
 ![0_Screenshot_20230430-215422~3_watermark_вс_30042023_220842](https://user-images.githubusercontent.com/130136939/235490193-da2756bb-55fe-4245-a887-403d72d77a99.jpg)
